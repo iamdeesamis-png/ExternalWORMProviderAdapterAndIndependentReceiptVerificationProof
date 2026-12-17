@@ -1,0 +1,32 @@
+{
+  "name": "Repo43 external WORM provider adapter and receipt verification CI",
+  "version": 1,
+  "runtime": "Python standard library plus preinstalled OpenSSL CLI",
+  "network": false,
+  "package_install": false,
+  "upstream_write": false,
+  "real_provider_connection": false,
+  "real_provider_account": false,
+  "real_credentials": false,
+  "real_receipts": false,
+  "production_execution": false,
+  "provider_implementation": "SYNTHETIC_MOCK_ONLY",
+  "required_interface": ["put_anchor", "get_receipt", "list_heads"],
+  "retention_mode": "COMPLIANCE",
+  "admin_separation": ["writer", "retention_admin", "provider_admin", "auditor_a", "auditor_b"],
+  "live_baseline": {
+    "providers_connected": 0,
+    "provider_receipts_verified": 0,
+    "worm_provider_status": "NOT_VERIFIED",
+    "ceremony": "NO_GO_UNCHANGED",
+    "production": "BLOCKED_L0"
+  },
+  "commands": [
+    "python3 -m compileall -q eworm tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m eworm live-evaluate",
+    "python3 -m eworm simulate",
+    "python3 -m eworm verify-live-provider",
+    "python3 -m eworm verify-live-receipts"
+  ]
+}

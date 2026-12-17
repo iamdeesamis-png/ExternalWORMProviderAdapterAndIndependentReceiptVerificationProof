@@ -1,0 +1,9 @@
+class EWormError(Exception):pass
+class ContractError(EWormError):pass
+class AttestationError(EWormError):pass
+class AuthorizationError(EWormError):pass
+class RetentionError(EWormError):pass
+class ReceiptError(EWormError):pass
+class SplitViewError(EWormError):pass
+class RecoveryError(EWormError):pass
+class RevocationError(EWormError):pass

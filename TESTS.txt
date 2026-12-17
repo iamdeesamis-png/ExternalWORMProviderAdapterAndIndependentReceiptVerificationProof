@@ -1,0 +1,53 @@
+test_active_witness_key_status_passes (test_eworm.WORMProviderTests.test_active_witness_key_status_passes) ... ok
+test_forged_key_status_issuer_signature_rejected (test_eworm.WORMProviderTests.test_forged_key_status_issuer_signature_rejected) ... ok
+test_fuzz_attestation_capabilities_fail_closed (test_eworm.WORMProviderTests.test_fuzz_attestation_capabilities_fail_closed) ... ok
+test_fuzz_receipt_retention_metadata_fail_closed (test_eworm.WORMProviderTests.test_fuzz_receipt_retention_metadata_fail_closed) ... ok
+test_fuzz_receipt_signature_hex_fail_closed (test_eworm.WORMProviderTests.test_fuzz_receipt_signature_hex_fail_closed) ... ok
+test_live_evaluation_exact_not_verified_baseline (test_eworm.WORMProviderTests.test_live_evaluation_exact_not_verified_baseline) ... ok
+test_malformed_head_observation_fails_closed (test_eworm.WORMProviderTests.test_malformed_head_observation_fails_closed) ... ok
+test_malformed_object_lock_proof_fails_closed (test_eworm.WORMProviderTests.test_malformed_object_lock_proof_fails_closed) ... ok
+test_malformed_provider_receipt_list_fails_closed (test_eworm.WORMProviderTests.test_malformed_provider_receipt_list_fails_closed) ... ok
+test_malformed_receipt_metadata_object_fails_closed (test_eworm.WORMProviderTests.test_malformed_receipt_metadata_object_fails_closed) ... ok
+test_malformed_source_receipt_fails_closed (test_eworm.WORMProviderTests.test_malformed_source_receipt_fails_closed) ... ok
+test_missing_provider_receipt_breaks_recovery_chain (test_eworm.WORMProviderTests.test_missing_provider_receipt_breaks_recovery_chain) ... ok
+test_only_registered_auditors_can_read (test_eworm.WORMProviderTests.test_only_registered_auditors_can_read) ... ok
+test_only_writer_can_submit (test_eworm.WORMProviderTests.test_only_writer_can_submit) ... ok
+test_provider_bootstrap_from_existing_repo42_checkpoint_is_explicit (test_eworm.WORMProviderTests.test_provider_bootstrap_from_existing_repo42_checkpoint_is_explicit) ... ok
+test_provider_capability_attestation_signature_passes (test_eworm.WORMProviderTests.test_provider_capability_attestation_signature_passes) ... ok
+test_provider_delete_detected_by_independent_expected_head (test_eworm.WORMProviderTests.test_provider_delete_detected_by_independent_expected_head) ... ok
+test_provider_head_signature_forgery_detected (test_eworm.WORMProviderTests.test_provider_head_signature_forgery_detected) ... ok
+test_provider_implements_required_interface (test_eworm.WORMProviderTests.test_provider_implements_required_interface) ... ok
+test_provider_receipt_signature_and_retention_verify (test_eworm.WORMProviderTests.test_provider_receipt_signature_and_retention_verify) ... ok
+test_provider_split_view_equivocation_detected (test_eworm.WORMProviderTests.test_provider_split_view_equivocation_detected) ... ok
+test_receipt_forgery_detected (test_eworm.WORMProviderTests.test_receipt_forgery_detected) ... ok
+test_receipt_only_recovery_reconstructs_repo42_chain (test_eworm.WORMProviderTests.test_receipt_only_recovery_reconstructs_repo42_chain) ... ok
+test_receipt_signature_forgery_detected (test_eworm.WORMProviderTests.test_receipt_signature_forgery_detected) ... ok
+test_receipt_wrong_anchor_binding_detected (test_eworm.WORMProviderTests.test_receipt_wrong_anchor_binding_detected) ... ok
+test_receipt_wrong_submitter_verifier_blocked (test_eworm.WORMProviderTests.test_receipt_wrong_submitter_verifier_blocked) ... ok
+test_repo42_witness_quorum_shortfall_blocks_adapter (test_eworm.WORMProviderTests.test_repo42_witness_quorum_shortfall_blocks_adapter) ... ok
+test_retention_period_cannot_be_shortened_at_submission (test_eworm.WORMProviderTests.test_retention_period_cannot_be_shortened_at_submission) ... ok
+test_retention_shortening_after_write_detected (test_eworm.WORMProviderTests.test_retention_shortening_after_write_detected) ... ok
+test_role_collision_blocks_provider_attestation (test_eworm.WORMProviderTests.test_role_collision_blocks_provider_attestation) ... ok
+test_single_admin_cannot_delete_or_shorten (test_eworm.WORMProviderTests.test_single_admin_cannot_delete_or_shorten) ... ok
+test_stale_provider_attestation_blocked (test_eworm.WORMProviderTests.test_stale_provider_attestation_blocked) ... ok
+test_synthetic_end_to_end_all_failure_injections_detected (test_eworm.WORMProviderTests.test_synthetic_end_to_end_all_failure_injections_detected) ... ok
+test_two_independent_provider_head_observations_pass (test_eworm.WORMProviderTests.test_two_independent_provider_head_observations_pass) ... ok
+test_unsafe_provider_attestation_capability_blocked (test_eworm.WORMProviderTests.test_unsafe_provider_attestation_capability_blocked) ... ok
+test_upstream_43_manifests_before_and_after_match (test_eworm.WORMProviderTests.test_upstream_43_manifests_before_and_after_match) ... ok
+test_witness_key_rotation_evidence_passes_and_old_key_is_not_usable (test_eworm.WORMProviderTests.test_witness_key_rotation_evidence_passes_and_old_key_is_not_usable) ... ok
+test_witness_revocation_detected (test_eworm.WORMProviderTests.test_witness_revocation_detected) ... ok
+test_writer_retention_admin_provider_admin_and_two_auditors_separated (test_eworm.WORMProviderTests.test_writer_retention_admin_provider_admin_and_two_auditors_separated) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 33.523s
+
+OK
+
+=== FINAL CI DECISION ===
+CI: PASS; compileall PASS; unittest 39/39 PASS; CLI live-evaluate PASS; CLI synthetic simulation PASS; CLI live provider check NOT_VERIFIED as required; CLI live receipt check NOT_VERIFIED as required.
+Synthetic provider: 2 signed provider receipts verified; Repo42 witness quorum reverified; COMPLIANCE retention/object-lock proof verified; 2 independent auditor head observations PASS; receipt-only recovery PASS.
+Failure injection: provider delete detected; retention shortening detected; forged receipt detected; split-view equivocation detected; single-admin delete/shorten denied.
+Witness lifecycle: signed ACTIVE evidence PASS; REVOKED key detected; ROTATED key evidence PASS.
+Live: providers_connected=0; provider_receipts_verified=0; WORM=NOT_VERIFIED; ceremony=NO_GO_UNCHANGED; production=BLOCKED_L0; execution_enabled=false.
+Upstream: 43/43 manifests PASS; before/after digests identical; upstream modifications=0.
+All signatures and identities are synthetic; no live provider or external receipt was used.

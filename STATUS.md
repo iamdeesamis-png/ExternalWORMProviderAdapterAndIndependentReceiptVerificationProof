@@ -1,0 +1,25 @@
+# Repo43 status
+
+- Board key: externalwormprovideradapterandindependentreceiptverificationproof-repo43
+- Board item: 8583fb9a-2d4f-4314-9b94-d1ad6cb083e2
+- Claimant: chatgpt-penguin
+- Workspace: ~/work/ExternalWORMProviderAdapterAndIndependentReceiptVerificationProof
+- Preflight: 43/43 upstream manifests PASS before build.
+- Postflight: 43/43 upstream manifests PASS; before/after manifest digests identical; upstream modifications 0.
+- CI: PASS; 39/39 tests; compileall PASS; all CLI checks PASS.
+- Provider contract: put_anchor/get_receipt/list_heads.
+- Provider implementation: MockWORMProvider only; real provider connector NOT IMPLEMENTED.
+- Capability attestation: synthetic provider-signed Ed25519 fixture PASS.
+- Admin separation: writer, retention admin, provider admin and two auditors have distinct synthetic references.
+- Retention: synthetic COMPLIANCE mode; object-lock proof, immutable metadata and minimum retention verified.
+- Receipts: 2 synthetic provider receipts independently verified and bound to Repo42 source store rows and 2-of-3 witness signatures.
+- Split-view: two signed auditor observations compared; provider-signed equivocation detected.
+- Deletion/omission: detected against a previously retained independent head checkpoint.
+- Receipt-only recovery: PASS; two anchor rows reconstructed from provider-signed receipts alone.
+- Bootstrap: recovery from a later Repo42 checkpoint explicitly reports history_complete_from_genesis=false and preserves predecessor reference.
+- Failure injection: provider delete, retention shortened, forged receipt and split view all fail closed.
+- Admin policy: single-admin delete and retention-shortening attempts denied.
+- Witness lifecycle: ACTIVE signature verified; REVOKED key detected; ROTATED key evidence verified.
+- Live: providers_connected=0; provider_receipts_verified=0; WORM NOT_VERIFIED; ceremony NO_GO_UNCHANGED; production BLOCKED_L0; execution disabled.
+- No real provider accounts, endpoints, credentials, receipts, PII, witnesses or anchors. No network, signup, install, phone, spend, deployment, execution, release, publishing or GitHub.
+- Local Git only; no commits and no remotes.
